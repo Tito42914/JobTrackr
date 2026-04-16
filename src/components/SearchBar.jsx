@@ -1,14 +1,25 @@
 function SearchBar() {
   return (
     <section>
-      {/* Search and filter controls.
-          Matches the search/filter bar in Figma:
-          search input + status filter dropdown area. */}
-      <input type="text" placeholder="Search/filter bar" />
-      <button>Search</button>
-      <select>
-        <option>Status filter</option>
-      </select>
+      <div>
+        <label htmlFor="search">
+        Search:  
+          <input 
+            type="text" 
+            name="search"
+            id="search"            
+            placeholder="Search jobs..." 
+          />
+        </label>
+          <select id="status-filter" name="status-filter">
+            <option>Status filter</option>
+            <option>All statuses</option>
+            <option>Applied</option>
+            <option>Interviewing</option>
+            <option>Offer</option>
+            <option>Rejected</option>
+          </select>
+      </div>      
     </section>
   );
 }
