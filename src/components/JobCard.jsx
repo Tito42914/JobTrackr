@@ -1,11 +1,11 @@
 function JobCard() {
   return (
-    <article>
-      {/* Individual job card.
-          Matches each card inside the job list area in Figma.
-          This will later show one saved application entry. */}
-      <h3>Job Title</h3>
-      <p>Company name and details go here.</p>
+    <article className="job-card">
+      <h3>Junior Frontend Developer</h3>
+      <p>Company: Example Co</p>
+      <p>Location: London</p>
+      <p>Status: Applied</p>
+      <p>Date Applied: 17 Apr 2026</p>
     </article>
   );
 }
