@@ -1,11 +1,11 @@
-function JobCard() {
+function JobCard({ job }) {
   return (
     <article className="job-card">
-      <h3>Junior Frontend Developer</h3>
-      <p>Company: Example Co</p>
-      <p>Location: London</p>
-      <p>Status: Applied</p>
-      <p>Date Applied: 17 Apr 2026</p>
+      <h3>{job.role}</h3>
+      <p>{job.company}</p>
+      <p>{job.location}</p>
+      <p>{job.status}</p>
+      <p>{job.dateApplied}</p>
     </article>
   );
 }

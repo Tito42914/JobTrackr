@@ -1,16 +1,16 @@
 import JobCard from "./JobCard";
 
-function JobList() {
+function JobList({ jobs }) {
   return (
     <section>
       <div>
         <h2>Job List</h2>
-        <JobCard />
-        <JobCard />
-        <JobCard />
-      </div>      
+        {jobs.map((job) => <JobCard key={job.id} job={job} />)}
+
+      </div>
     </section>
   );
+
 }
 
 export default JobList;
