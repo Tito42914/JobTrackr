@@ -1,10 +1,12 @@
 function SearchBar({ searchTerm, setSearchTerm, statusFilter, setStatusFilter }) {
   return (
-    <section>
-      <div>
-        <label htmlFor="search">
+    <section className="search-section">
+      {/* Search and filter controls */}
+      <div className="search-controls">
+        <label className="search-label" htmlFor="search">
         Search:  
           <input 
+            className="search-input"
             type="text" 
             name="search"
             id="search"            
@@ -14,12 +16,12 @@ function SearchBar({ searchTerm, setSearchTerm, statusFilter, setStatusFilter })
           />
         </label>
           <select
+            className="status-select"
             id="status-filter"
             name="status-filter"
             value={statusFilter}
             onChange={(event) => setStatusFilter(event.target.value)}
             >
-              <option>Status filter</option>
               <option>All statuses</option>
               <option>Applied</option>
               <option>Interviewing</option>

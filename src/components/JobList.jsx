@@ -1,11 +1,16 @@
 import JobCard from "./JobCard";
 
-function JobList({ jobs }) {
+function JobList({ jobs, deleteJob }) {
   return (
-    <section>
-      <div>
+    <section className="job-list-section">
+      {/* Job list wrapper and empty-state fallback */}
+      <div className="job-list">
         <h2>Job List</h2>
-        {jobs.map((job) => <JobCard key={job.id} job={job} />)}
+        {jobs.length === 0 ? (
+          <p className="empty-state">No jobs match your current search or filter.</p>
+        ) : (
+          jobs.map((job) => <JobCard key={job.id} job={job} deleteJob={deleteJob} />)
+        )} 
 
       </div>
     </section>

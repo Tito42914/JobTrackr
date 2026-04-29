@@ -1,12 +1,14 @@
 function StatsCards({ jobs }) {
+  // Derived counts based on the current jobs array.
   const totalJobs = jobs.length;
   const interviewingJobs = jobs.filter((job) => job.status === "Interviewing").length;
   const offeredJobs = jobs.filter((job) => job.status === "Offer").length;
   const rejectedJobs = jobs.filter((job) => job.status === "Rejected").length;
 
   return (
-    <section className="outer-container">
-      <div className="inner-container">
+    <section className="stats-section">
+      {/* Summary stats row */}
+      <div className="stats-grid">
         <div className="stat-card">
           <p>Total Jobs</p>
           <p>{totalJobs}</p>
